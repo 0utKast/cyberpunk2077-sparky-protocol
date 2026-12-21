@@ -13,7 +13,8 @@
 > **🌍 Navigation & Direct Downloads / Navegación y Descarga Directa (`v2.0.0`):**
 > - 🧩 **[Nexus Mods Page (`cyberpunk2077/mods/38982`)](https://www.nexusmods.com/cyberpunk2077/mods/38982)**
 > - 🎬 **[Watch v2.0.0 4K Live AI Showcase on YouTube (`youtu.be/oh9oSNnJVh0`)](https://youtu.be/oh9oSNnJVh0)** · **[Season 1 Trailer (`youtu.be/9MXEEu3NCcc`)](https://youtu.be/9MXEEu3NCcc)**
-> - 📦 **[Download Release `v2.0.0` on GitHub](https://github.com/0utKast/cyberpunk2077-sparky-protocol/releases/tag/v2.0.0)**
+> - 📦 **[Download Release `v2.0.3` (`ChispaNC_v2.0.3.zip` — 19-Locale ArchiveXL Patch)](https://github.com/0utKast/cyberpunk2077-sparky-protocol/releases/tag/v2.0.3)** · **[Release `v2.0.0` (Full Suite)](https://github.com/0utKast/cyberpunk2077-sparky-protocol/releases/tag/v2.0.0)**
+> - 🌐 **[Central Hub / Portal Central: videotutoriales.com](https://videotutoriales.com/)**
 >   - 🇺🇸 **`SparkyProtocol_EN_v2.0.0.zip`** — *Main Game Mod: 100% Pure English Standalone Edition*
 >   - 🇪🇸 **`ChispaNC_v2.0.0.zip`** — *Mod Principal: Edición Española / Bilingüe (ES & EN)*
 >   - 🤖 **`SPARKY_v2.0.0_LocalAI_Service_EN.zip`** — *Optional Live Local AI Bridge (EN: Ollama + F5-TTS/Kokoro + 162-card RAG)*
